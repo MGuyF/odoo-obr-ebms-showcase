@@ -1,0 +1,48 @@
+# Sensitive and proprietary files
+# These patterns help prevent accidental commits of sensitive content
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDE
+.idea/
+.vscode/
+*.sublime-*
+
+# Environment
+.env
+.env.local
+*.env
+
+# Logs
+*.log
+
+# Docker
+docker-compose.yml
+Dockerfile
+.docker/
+
+# Certificates and keys
+*.pem
+*.key
+*.cert
+*.crt
+*.p12
+*.pfx
+
+# Configuration with sensitive data
+*.config
+*.ini
+secrets/
