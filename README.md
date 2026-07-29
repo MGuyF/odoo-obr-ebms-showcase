@@ -1,6 +1,6 @@
 # EBMS Connector pour Odoo
 
-[![Odoo](https://img.shields.io/badge/Odoo-16%20|%2017-875A7B)](https://www.odoo.com)
+[![Odoo](https://img.shields.io/badge/Odoo-Compatible%20Versions-875A7B)](https://www.odoo.com)
 
 **EBMS Connector** est une solution d'intégration qui permet aux systèmes Odoo de se connecter au système de facturation électronique **eBM (Electronic Billing Management)** de l'**Office Burundais des Recettes (OBR)**.
 
